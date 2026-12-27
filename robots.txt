@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://rintaru-rintaru.github.io/sitemap.xml
+Sitemap: https://rintaru.github.io/rintaru-rintaru.github.io//sitemap.xml
