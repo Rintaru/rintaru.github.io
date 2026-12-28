@@ -27,7 +27,10 @@ graph TB;
 
 #### Purpose/Landscape:
 
-OK so the purpose of the custom slam project is to enable my dog to generate a usable
+The purpose of the custom slam project is to enable my dog to generate a digital map that is usable for navigation.
+Additionally, I want this project to be a platform for me to learn some complicated algorithms that I can go and use elsewhere.
+For the time being, the only hardware that I have available is a hiwonder robot dog with a 2D lidar mounted on top. One curve ball that I've had to deal with, is that this robot has been bundled with an old <i>old</i> 2014 Jetson nano, and it's running ROS 1 and ubuntu 18.04! I cannot escape the feeling that writing software for old hardware on an old OS and for that software to be an old era algorithm (SLAM algorithms these days [use deep learning](https://depth-anything-3.github.io/)) 
+
 
 #### Requirements:
 
