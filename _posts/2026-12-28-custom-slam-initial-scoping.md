@@ -11,6 +11,10 @@ So I've got this cool new robot dog from Hiwonder and now I need to justify the 
 So the first thing I'm going to be working on is a slam-from-scratch project, cos' I wanted to work on something that contained a lot of math. Plus SLAM specifically, relies a lot on optimizers which is a powerful technique with a lot of applications.
 Also in theory, I shouldn't have to address any of the hardware shortcomings of me dog so I can focus on writing software.
 
+### The Process<sup>(tm)</sup>
+
+
+
 ### Requirements:
 
 - Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline
