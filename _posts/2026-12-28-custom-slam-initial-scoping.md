@@ -49,4 +49,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Implementation milestones:
 
+- Build environment setup
 - Static Mapping
+- Localization and Mapping at slow speed
+- 3D Processing in unit test
