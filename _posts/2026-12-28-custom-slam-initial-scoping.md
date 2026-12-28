@@ -14,14 +14,15 @@ So I've got this cool new robot dog from Hiwonder and now I need to justify the 
 So the first thing I'm going to be working on is a slam-from-scratch project, cos' I wanted to work on something that contained a lot of math. Plus SLAM specifically, relies a lot on optimizers which is a powerful technique with a lot of applications.
 Also in theory, I shouldn't have to address any of the hardware shortcomings of me dog so I can focus on writing software.
 
-### A Macro level plan<sup>(tm)</sup>
+### A Macro level plan
 
-Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-knowledge-defining-macro-and-micro-329ca421c8f4">macro</a> level plan instead of just messing around with code immediately. So having consumed a lot of <a href="https://www.youtube.com/@PerunAU">Perun</a>'s content. Here's what that's gonna look like:
+Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-knowledge-defining-macro-and-micro-329ca421c8f4">macro</a> level plan instead of just messing around with code immediately. So drawing inspiration from the tons of <a href="https://youtu.be/EVqGEtPj0M0?si=3dzrXCcxbqB7JOKu&t=397">Perun</a>'s content, here's what that's gonna look like:
 
 ```mermaid
 graph TB;
-   id1[High Level Requirements]--determines-->id2[Architectural Decisions];
-   id2--determines-->id3[Implementation details];
+   id1[Purpose]--determines-->id2[Requirements];
+   id2--determines-->id3[Design decisions];
+   id4--determines-->id4[Implementation details]
 ```
 
 ### Requirements:
