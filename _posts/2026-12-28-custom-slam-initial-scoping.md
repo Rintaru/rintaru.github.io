@@ -27,11 +27,14 @@ graph TB;
 
 #### Purpose/Landscape:
 
+OK so the purpose of the custom slam project is to enable my dog to generate a usable
+
 #### Requirements:
 
 - Supported build environments should be ubuntu 24.04 and ubuntu 18.04
 - Supported hardware is x86 and ARM
 - Process 2D Lidar with the possibility of extending to 3D points
+- ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
 
 #### Design decisions:
 
