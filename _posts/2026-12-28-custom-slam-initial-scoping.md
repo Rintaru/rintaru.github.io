@@ -4,6 +4,9 @@ title: Custom Slam Initial Scoping out
 date: 2015-03-15 16:40:16
 description: first post about custom slam
 tags: custom_slam_project
+mermaid:
+  enabled: true
+  zoomable: true
 ---
 
 So I've got this cool new robot dog from Hiwonder and now I need to justify the $1000 purchase by doing some work on it.
