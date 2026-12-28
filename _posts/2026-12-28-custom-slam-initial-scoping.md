@@ -22,7 +22,7 @@ Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-kn
 graph TB;
    id1[Purpose/Landscape]--determines-->id2[Requirements];
    id2--determines-->id3[Design decisions];
-   id4--determines-->id4[Implementation milestones]
+   id3--determines-->id4[Implementation milestones]
 ```
 
 ### Purpose/Landscape:
