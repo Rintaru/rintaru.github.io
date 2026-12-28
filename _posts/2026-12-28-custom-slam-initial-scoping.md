@@ -34,6 +34,7 @@ For the time being, the only hardware that I have available is a hiwonder robot 
 
 I cannot escape the feeling that writing software for old hardware on an old OS and for that software to be an old era algorithm (SLAM algorithms these days [use deep learning](https://depth-anything-3.github.io/)) would be a waste of time, so I'll have to think about making my slam algorithm portable in some way.
 
+One other thing I'll have to deal with, is that a walking dog is a less than stable platform for a 2D lidar that needs to produce a navigable map, so I'll need to think about how I may compensate for orientation disturbances.
 
 #### Requirements:
 
