@@ -45,7 +45,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Design decisions:
 
-- Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline
+- Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline.
 
 #### Implementation milestones:
 
