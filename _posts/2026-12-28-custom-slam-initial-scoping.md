@@ -38,8 +38,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Requirements:
 
-- Supported build environments should be ubuntu 24.04 and ubuntu 18.04
-- Supported hardware is x86 and ARM
+- Supported build environments should be ubuntu 24.04 x86(my laptop) and ubuntu 18.04 ARM(robot dog)
 - Process 2D Lidar with the possibility of extending to 3D points
 - ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
 - Data pipeline to generate performance comparisons against gmapping and google cartographer 
