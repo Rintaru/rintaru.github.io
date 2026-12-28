@@ -14,14 +14,11 @@ Also in theory, I shouldn't have to address any of the hardware shortcomings of 
 ### A Macro level plan<sup>(tm)</sup>
 
 Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-knowledge-defining-macro-and-micro-329ca421c8f4">macro</a> level plan instead of just messing around with code immediately. So having consumed a lot of <a href="https://www.youtube.com/@PerunAU">Perun</a>'s content. Here's what that's gonna look like:
- 1. Determine high level requirements
- 2. Architectural decisions
- 3. Initial Implementation outline
 
- ```mermaid
+```mermaid
 graph TB;
-    id1[High Level Requirements]--determines-->id2[Architectural Decisions];
-    id2--determines-->id3[Implementation details];
+   id1[High Level Requirements]--determines-->id2[Architectural Decisions];
+   id2--determines-->id3[Implementation details];
 ```
 
 ### Requirements:
