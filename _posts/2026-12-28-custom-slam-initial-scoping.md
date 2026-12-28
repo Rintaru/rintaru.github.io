@@ -20,14 +20,23 @@ Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-kn
 
 ```mermaid
 graph TB;
-   id1[Purpose]--determines-->id2[Requirements];
+   id1[Purpose/Landscape]--determines-->id2[Requirements];
    id2--determines-->id3[Design decisions];
-   id4--determines-->id4[Implementation details]
+   id4--determines-->id4[Implementation milestones]
 ```
+
+### Purpose/Landscape:
 
 ### Requirements:
 
-- Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline
 - Supported build environments should be ubuntu 24.04 and ubuntu 18.04
 - Supported hardware is x86 and ARM
 - Process 2D Lidar with the possibility of extending to 3D points
+
+### Design decisions:
+
+- Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline
+
+### Implementation milestones:
+
+- Mapping
