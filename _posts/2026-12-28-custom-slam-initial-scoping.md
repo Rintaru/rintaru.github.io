@@ -13,7 +13,10 @@ Also in theory, I shouldn't have to address any of the hardware shortcomings of 
 
 ### The Process<sup>(tm)</sup>
 
-
+Having consumed a lot of <a href="https://www.youtube.com/@PerunAU">Perun</a>'s content. Here's what the planning process is gonna look like:
+ 1. Determine high level requirements
+ 2. Architectural decisions
+ 3. Initial Implementation outline
 
 ### Requirements:
 
