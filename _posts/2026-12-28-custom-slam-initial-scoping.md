@@ -16,7 +16,7 @@ Also in theory, I shouldn't have to address any of the hardware shortcomings of 
 
 ### A Macro level plan
 
-Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-knowledge-defining-macro-and-micro-329ca421c8f4">macro</a> level plan instead of just messing around with code immediately. So drawing inspiration from the tons of <a href="https://youtu.be/EVqGEtPj0M0?si=3dzrXCcxbqB7JOKu&t=397">Perun</a>'s content, here's what that's gonna look like:
+Ok, so it turns out I should have a <a href="https://medium.com/@woodywu/game-knowledge-defining-macro-and-micro-329ca421c8f4">macro</a> level plan instead of just messing around with code immediately. So drawing inspiration from the tons of <a href="https://youtu.be/EVqGEtPj0M0?si=3dzrXCcxbqB7JOKu&t=397">Perun</a>'s content that i've consumed, here's what that's gonna look like:
 
 ```mermaid
 graph TB;
