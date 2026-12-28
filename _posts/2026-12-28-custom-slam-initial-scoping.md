@@ -34,7 +34,7 @@ For the time being, the only hardware that I have available is a hiwonder robot 
 
 I cannot escape the feeling that writing software for old hardware on an old OS and for that software to be an old era algorithm (SLAM algorithms these days [use deep learning](https://depth-anything-3.github.io/)) would be a waste of time, so I'll have to think about making my slam algorithm portable in some way.
 
-One other thing I'll have to deal with, is that a walking dog is a less than stable platform for a 2D lidar that needs to produce a navigable map, so I'll need to think about how I may compensate for orientation disturbances.
+One other thing I'll have to deal with, is that a walking dog is a less than stable platform for a 2D lidar that needs to produce a navigable map, so I'll need to think about how I may compensate for orientation disturbances. I think in hindsight, I should have gone for a project that's more suited to my platform.
 
 #### Requirements:
 
@@ -42,6 +42,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 - Supported hardware is x86 and ARM
 - Process 2D Lidar with the possibility of extending to 3D points
 - ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
+- Data pipeline to generate performance comparisons against gmapping and google cartographer 
 
 #### Design decisions:
 
