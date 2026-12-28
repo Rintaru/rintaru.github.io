@@ -13,6 +13,6 @@ Also in theory, I shouldn't have to address any of the hardware shortcomings of 
 
 ### Architectural decisions:
 
- > Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline
- > Supported build environments should be ubuntu 24.04 and ubuntu 18.04
- > Supported hardware is x86 and ARM
+> Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline
+> Supported build environments should be ubuntu 24.04 and ubuntu 18.04
+> Supported hardware is x86 and ARM
