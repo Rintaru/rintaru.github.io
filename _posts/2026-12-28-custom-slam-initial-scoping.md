@@ -49,4 +49,4 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Implementation milestones:
 
-- Mapping
+- Static Mapping
