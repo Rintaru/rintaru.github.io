@@ -2,7 +2,7 @@
 layout: default
 permalink: /
 title: blog
-nav: false
+nav: true
 nav_order: 1
 pagination:
   enabled: true
