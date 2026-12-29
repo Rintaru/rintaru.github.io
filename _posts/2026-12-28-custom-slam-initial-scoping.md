@@ -53,5 +53,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 - Build environment setup
 - Static Mapping
-- Localization and Mapping at slow speed
+- Localization and Mapping at slow speed on laptop
+- Localization and Mapping at slow speed on robot dog
+- Optimization and refactor
 - 3D Processing in unit test
