@@ -42,6 +42,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 - Process 2D Lidar with the possibility of extending to 3D points
 - ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
 - Data pipeline to generate performance comparisons against other slam algorithms
+- Orientation disturbance tolerant
 
 #### Design decisions:
 
