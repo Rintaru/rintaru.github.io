@@ -46,7 +46,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Design decisions:
 
-- Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline.
+- Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline and write my own optimizer.
 - Buildable as a Library independent from ROS (perhaps as a header only library)
 - Supported build environments should be ubuntu 24.04 x86(my laptop) and ubuntu 18.04 ARM(robot dog)
 
