@@ -32,7 +32,7 @@ Additionally, I want this project to be a platform for me to learn some complica
 
 For the time being, the only hardware that I have available is a hiwonder robot dog with a 2D lidar mounted on top. One curve ball that I've had to deal with, is that this robot has been bundled with an old <i>old</i> 2014 Jetson nano, and it's running ROS 1 and ubuntu 18.04!
 
-I cannot escape the feeling that writing software for old hardware on an old OS and for that software to be an old era algorithm (SLAM algorithms these days [use deep learning](https://depth-anything-3.github.io/)) would be a waste of time, so I'll have to think about making my slam algorithm portable in some way.
+I cannot escape the feeling that writing software for old hardware on an old OS would be a waste of time, so I'll have to think about making my slam algorithm portable in some way.
 
 One other thing I'll have to deal with, is that a walking dog is a less than stable platform for a 2D lidar that needs to produce a navigable map, so I'll need to think about how I may compensate for orientation disturbances. I think in hindsight, I should have gone for a project that's more suited to my platform.
 
