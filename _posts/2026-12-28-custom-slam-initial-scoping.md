@@ -38,7 +38,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Requirements:
 
-- Supported build environments should be ubuntu 24.04 x86(my laptop) and ubuntu 18.04 ARM(robot dog)
+- SLAM algorithm should be portable
 - Process 2D Lidar with the possibility of extending to 3D points
 - ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
 - Data pipeline to generate performance comparisons against other slam algorithms
@@ -47,6 +47,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 - Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline.
 - Buildable as a Library independent from ROS (perhaps as a header only library)
+- Supported build environments should be ubuntu 24.04 x86(my laptop) and ubuntu 18.04 ARM(robot dog)
 
 #### Implementation milestones:
 
