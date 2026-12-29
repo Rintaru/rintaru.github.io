@@ -43,9 +43,11 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 - ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
 - Data pipeline to generate performance comparisons against other slam algorithms
 
+
 #### Design decisions:
 
 - Use <a href="https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45466.pdf">Google Cartographer</a> as a baseline.
+- Buildable as a Library independent from ROS (perhaps as a header only library)
 
 #### Implementation milestones:
 
