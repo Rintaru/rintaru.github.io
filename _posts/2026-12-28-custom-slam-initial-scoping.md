@@ -48,7 +48,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 #### Requirements:
 
 - <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a> compliant
-- SLAM algorithm should be portable (in particular, it shouldn't be dependent on ROS 1s)
+- SLAM algorithm should be portable (in particular, it shouldn't be dependent on ROS 1)
 - Orientation disturbance tolerant
 
 In addition to these requirements, I'm gonna add a couple more:
