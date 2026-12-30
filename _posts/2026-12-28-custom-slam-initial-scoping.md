@@ -47,11 +47,16 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Requirements:
 
-- SLAM algorithm should be portable
-- Process 2D Lidar with the possibility of extending to 3D points
 - <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a> compliant
-- Data pipeline to generate performance comparisons against other slam algorithms
+- SLAM algorithm should be portable
 - Orientation disturbance tolerant
+
+In addition to these requirements, I'm gonna add a couple more:
+
+- Data processing pipeline to generate performance comparisons against other slam algorithms
+- Process 2D Lidar with the possibility of extending to 3D points
+
+The processing pipeline is to help me gauge how well me code runs. I'm stipulating 3D point processing beccause I want to maximize use cases for my SLAM algorithm in the future.
 
 #### Design decisions:
 
