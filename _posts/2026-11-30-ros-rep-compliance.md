@@ -34,16 +34,16 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
     <swiper-slide>
         {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
         <div class="caption">Fig1 Legend:
-            <span style="color:red">Red:Unknown map grid point</span>
-            <span style="color:grey">Black: Obstacle map grid point</span>
-            <span style="color:white">White: Free map grid point</span>
+            <span style="color:red">Red:Unknown map grid point</span>,
+            <span style="color:grey">Black: Obstacle map grid point</span>,
+            <span style="color:white">White: Free map grid point</span>,
             <span style="color:green">Raw LIDAR</span></div>
     </swiper-slide>
 
     <swiper-slide>
         {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46_frames_of_reference.png" class="img-fluid rounded" %}
         <div class="caption">Fig2 Frames of reference:
-            <span style="color:red">Map grid frame of reference</span>
+            <span style="color:red">Map grid frame of reference</span>,
             <span style="color:green">Lidar frame of reference</span></div>
     </swiper-slide>
 
