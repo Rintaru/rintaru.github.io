@@ -40,12 +40,10 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
     </swiper-slide>
 
     <swiper-slide>
-        {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
+        {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46_frames_of_reference.png" class="img-fluid rounded" %}
         <div class="caption">Fig2 Frames of reference:
-            <span style="color:red"></span>
-            <span style="color:grey"></span>
-            <span style="color:white"></span>
-            <span style="color:green"></span></div>
+            <span style="color:red">Map grid frame of reference</span>
+            <span style="color:green">Lidar frame of reference</span></div>
     </swiper-slide>
 
 </swiper-container>
