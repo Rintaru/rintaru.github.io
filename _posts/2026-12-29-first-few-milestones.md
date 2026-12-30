@@ -12,4 +12,4 @@ Stuff to write about:
 
 - build system decisions
 - functional pattern
-- mapping milestone
+- static mapping milestone

@@ -41,11 +41,11 @@ The purpose of this slam-from-scratch project, is to teach me math-heavy concept
 Additionally I'll be evaluating usefulness for autonomous navigation, this will probably mean lining up with <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a>.
 Additionally, I want this project to be a platform for me to learn some complicated algorithms that I can go and use elsewhere.
 
-For the time being, the only hardware that I have available is a hiwonder robot dog with a 2D lidar mounted on top. One curve ball that I've had to deal with, is that this robot has been bundled with an old <i>old</i> 2019 Jetson nano, and it's running ROS 1 and ubuntu 18.04!!
+For the time being, the only hardware that I have available is a hiwonder robot dog with a 2D LIDAR mounted on top. One curve ball that I've had to deal with, is that this robot has been bundled with an old <i>old</i> 2019 Jetson nano, and it's running ROS 1 and ubuntu 18.04!!
 
 I cannot escape the feeling that writing software for old hardware on an old OS would be a waste of time, so I'll have to think about making my slam algorithm portable in some way.
 
-One other thing I'll have to deal with, is that a walking dog is a less than stable platform for a 2D lidar that needs to produce a navigable map, so I'll need to think about how I may compensate for orientation disturbances. I think in hindsight, I should have gone for a project that's more suited to my platform.
+One other thing I'll have to deal with, is that a walking dog is a less than stable platform for a 2D LIDAR that needs to produce a navigable map, so I'll need to think about how I may compensate for orientation disturbances. I think in hindsight, I should have gone for a project that's more suited to my platform.
 
 #### Requirements:
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Making Slam ROS REP Compliance
+title: Slam ROS REP Compliance as well as publishing pose data
 date: 2026-12-30 11:40:16
 description: What the title says
 mermaid:
@@ -13,3 +13,7 @@ Not gonna rehash rep [105](https://www.ros.org/reps/rep-0105.html) and [103](htt
 ### Wait, so why am I doing this?
 
 As per the requirements that I've set out in [here](https://rintaru.github.io/blog/2026/custom-slam-initial-scoping/), I want to be able to compare my slam-from-scratch's performance against other slam algorithms. The easiest way to test this is to feed global path planning algorithms outputs from mine and other slam algorithms and see how those path planners react. That brings us to this current article. Inorder to get my slam-from-scratch algorithm to talk to other path planners, it needs to be compliant with ROS Rep 105 and 103.
+
+Currently, these rviz outputs from slam-from-scratch are a lie. Rviz is able to align raw LIDAR to the published map cos' the robot is not moving and maps are published with the hardcoded assumption that the robot is not moving. Breaking away from this hardcoded assumption is gonna require a bunch of work, but the 1st step is to start publishing pose estimates and also involves compliance to ROS Rep 105 and 103.
+
+###
