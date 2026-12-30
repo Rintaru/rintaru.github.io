@@ -9,7 +9,7 @@ mermaid:
   zoomable: false
 ---
 
-So I've got this cool new robot dog from Hiwonder and now I need to justify the $1000 purchase by doing some work on it.
+So I've got this cool new robot dog from Hiwonder and now I need to justify the $1000 purchase by building something cool with it.
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
