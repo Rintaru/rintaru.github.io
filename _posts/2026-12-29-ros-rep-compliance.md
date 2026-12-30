@@ -16,4 +16,6 @@ As per the requirements that I've set out in [here](https://rintaru.github.io/bl
 
 Currently, these rviz outputs from slam-from-scratch are a lie. Rviz is able to align raw LIDAR to the published map cos' the robot is not moving and maps are published with the hardcoded assumption that the robot is not moving. Breaking away from this hardcoded assumption is gonna require a bunch of work, but the 1st step is to start publishing pose estimates and also involves compliance to ROS Rep 105 and 103.
 
-###
+### The Details:
+
+Ok so what does this actually entail? Currently,

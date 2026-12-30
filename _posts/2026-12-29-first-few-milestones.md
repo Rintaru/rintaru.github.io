@@ -10,6 +10,7 @@ mermaid:
 
 Stuff to write about:
 
-- build system decisions
-- functional pattern
-- static mapping milestone
+- Build system decisions
+- Functional pattern
+- Static mapping milestone
+- Probably should have a data graph of some sort
