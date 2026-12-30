@@ -17,7 +17,7 @@ So I've got this cool new robot dog from Hiwonder and now I need to justify the 
     </div>
 </div>
 <div class="caption">
-    A simple, elegant caption looks good between image rows, after each row, or doesn't have to be there at all.
+    Ok, just gotta give him a name now...
 </div>
 
 So the first thing I'm going to be working on is a slam-from-scratch project, cos' I wanted to work on something that contained a lot of math. Plus SLAM specifically, relies a lot on optimizers which is a powerful technique with a lot of applications.
