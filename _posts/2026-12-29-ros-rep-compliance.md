@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Slam ROS REP Compliance as well as publishing pose data
-date: 2026-12-30 11:40:16
+date: 2026-11-30 11:40:16
 description: What the title says
 mermaid:
   enabled: true
