@@ -20,5 +20,25 @@ Currently, these rviz outputs from slam-from-scratch are a lie. Rviz is able to 
 
 ### The Details:
 
-Screenshot from 2026-12-30 18-37-46.png
 Ok so what does this actually entail? Removing any hard coded assumptions, this is what the rviz output looks like:
+
+<swiper-container
+    slides-per-view="1"
+    navigation="true"
+    pagination="true"
+    pagination-clickable="true"
+    loop="true">
+
+    <swiper-slide>
+        {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
+    </swiper-slide>
+
+    <swiper-slide>
+        {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
+    </swiper-slide>
+
+    <swiper-slide>
+        {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
+    </swiper-slide>
+
+</swiper-container>
