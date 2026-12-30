@@ -45,9 +45,7 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
             <span style="color:red"></span>
             <span style="color:grey"></span>
             <span style="color:white"></span>
-            <span style="color:green"></span>
-
-</div>
+            <span style="color:green"></span></div>
     </swiper-slide>
 
 </swiper-container>
