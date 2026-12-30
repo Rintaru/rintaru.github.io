@@ -54,11 +54,11 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 - SLAM algorithm should be portable (in particular, it shouldn't be dependent on ROS 1)
 - Orientation disturbance tolerant
 
-In addition to these requirements, I'm gonna add a couple more:
+In addition to these requirements, I'm gonna add one more:
 
 - Process 2D Lidar with the possibility of extending to 3D points
 
-The processing pipeline is to help me gauge how well me code runs. I'm stipulating 3D point processing beccause I want to maximize use cases for my SLAM algorithm in the future.
+I'm stipulating 3D point processing because I want to maximize use cases for my SLAM algorithm in the future.
 
 #### Design decisions:
 
