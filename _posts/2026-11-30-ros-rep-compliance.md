@@ -48,3 +48,5 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
     </swiper-slide>
 
 </swiper-container>
+
+There are two reasons for why the Rviz view looks like this: Firstly, in ROS REP 103, LIDAR frames of reference treat right direction(x+) as forwards, whereas map frames of reference treat north(y+) as forwards. Secondly, there is nothing that is publishing the pose of LIDAR's origin relative to the map origin.
