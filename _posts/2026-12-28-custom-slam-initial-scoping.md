@@ -11,6 +11,18 @@ mermaid:
 
 So I've got this cool new robot dog from Hiwonder and now I need to justify the $1000 purchase by doing some work on it.
 
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/9.jpg" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/7.jpg" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    A simple, elegant caption looks good between image rows, after each row, or doesn't have to be there at all.
+</div>
+
 So the first thing I'm going to be working on is a slam-from-scratch project, cos' I wanted to work on something that contained a lot of math. Plus SLAM specifically, relies a lot on optimizers which is a powerful technique with a lot of applications.
 Also in theory, I shouldn't have to address any of the hardware shortcomings of me dog so I can focus on writing software.
 
@@ -27,7 +39,7 @@ graph TB;
 
 #### Purpose/Landscape:
 
-The purpose of the custom slam project is to enable my dog to generate a digital map that is usable for path planning and navigation.
+The purpose of the custom slam project is to enable my dog to generate a digital map that is usable for path planning and navigation, this will probably mean lining up with <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a>.
 Additionally, I want this project to be a platform for me to learn some complicated algorithms that I can go and use elsewhere.
 
 For the time being, the only hardware that I have available is a hiwonder robot dog with a 2D lidar mounted on top. One curve ball that I've had to deal with, is that this robot has been bundled with an old <i>old</i> 2014 Jetson nano, and it's running ROS 1 and ubuntu 18.04!
@@ -40,7 +52,7 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 - SLAM algorithm should be portable
 - Process 2D Lidar with the possibility of extending to 3D points
-- ROS <a href="https://www.ros.org/reps/rep-0105.html">Rep 105</a> compliant
+- <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a> compliant
 - Data pipeline to generate performance comparisons against other slam algorithms
 - Orientation disturbance tolerant
 
