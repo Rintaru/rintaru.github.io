@@ -32,12 +32,22 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
 
     <swiper-slide>
         {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
-        <div class="caption">Legend: <span style="color:red">Red:Unknown map grid point</span> <span style="color:grey">Black: Obstacle map grid point</span> <span style="color:white">White: Free map grid point</span> <span style="color:green"> Raw LIDAR</span>.
-        </div>
+        <div class="caption">Fig1 Legend:
+            <span style="color:red">Red:Unknown map grid point</span>
+            <span style="color:grey">Black: Obstacle map grid point</span>
+            <span style="color:white">White: Free map grid point</span>
+            <span style="color:green">Raw LIDAR</span></div>
     </swiper-slide>
 
     <swiper-slide>
         {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
+        <div class="caption">Fig2 Frames of reference:
+            <span style="color:red"></span>
+            <span style="color:grey"></span>
+            <span style="color:white"></span>
+            <span style="color:green"></span>
+
+</div>
     </swiper-slide>
 
 </swiper-container>
