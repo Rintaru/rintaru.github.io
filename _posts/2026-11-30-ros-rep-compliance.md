@@ -32,10 +32,9 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
 
     <swiper-slide>
         {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
-    </swiper-slide>
-
-    <swiper-slide>
-        {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
+        <div class="caption">
+            Ok, just gotta give him a name now...
+        </div>
     </swiper-slide>
 
     <swiper-slide>
