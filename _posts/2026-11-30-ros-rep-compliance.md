@@ -28,7 +28,8 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
     pagination="true"
     pagination-clickable="true"
     effect="fade"
-    loop="false">
+    loop="false"
+    fade-effect-cross-fade="true">
 
     <swiper-slide>
         {% include figure.liquid path="assets/img/Screenshot_from_2026-12-30_18-37-46.png" class="img-fluid rounded" %}
