@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Building SLAM From Scratch
+title: First Few Milestones
 date: 2026-12-30 16:40:16
 description: description of the first few milestones that I've hit
 tags: custom_slam_project
@@ -9,4 +9,4 @@ mermaid:
   zoomable: false
 ---
 
-Hoopla!
+Stuff to write about.
