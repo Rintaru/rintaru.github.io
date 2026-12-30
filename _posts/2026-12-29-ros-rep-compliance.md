@@ -18,4 +18,5 @@ Currently, these rviz outputs from slam-from-scratch are a lie. Rviz is able to 
 
 ### The Details:
 
-Ok so what does this actually entail? Currently,
+Screenshot from 2026-12-30 18-37-46.png
+Ok so what does this actually entail? Removing any hard coded assumptions, this is what the rviz output looks like:
