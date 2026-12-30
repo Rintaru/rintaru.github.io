@@ -9,4 +9,8 @@ mermaid:
   zoomable: false
 ---
 
-Stuff to write about.
+Stuff to write about:
+
+- build system decisions
+- functional pattern
+- mapping milestone
