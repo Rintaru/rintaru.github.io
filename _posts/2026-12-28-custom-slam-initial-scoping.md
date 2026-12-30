@@ -52,11 +52,11 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Implementation milestones:
 
-- Build environment setup
-- Static Mapping with stationary robot
-- Localization and Mapping at slow speed on laptop
-- Localization and Mapping at slow speed on robot dog
-- Unit testing
-- Bench marking pipeline to compare against other algorithms
-- Optimization and refactor
-- 3D Processing in unit test
+1. Build environment setup
+2. Static Mapping with stationary robot
+3. Localization and Mapping at slow speed on laptop
+4. Localization and Mapping at slow speed on robot dog
+5. Unit testing
+6. Bench marking pipeline to compare against other algorithms
+7. Optimization and refactor
+8. 3D Processing in unit test
