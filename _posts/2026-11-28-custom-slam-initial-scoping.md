@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Building SLAM From Scratch
-date: 2026-12-28 16:40:16
+date: 2026-11-28 16:40:16
 description: first post about slam-from-scratch
 tags: custom_slam_project
 mermaid:
