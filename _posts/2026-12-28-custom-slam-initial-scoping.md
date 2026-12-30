@@ -7,8 +7,6 @@ tags: custom_slam_project
 mermaid:
   enabled: true
   zoomable: false
-images:
-  slider: true
 ---
 
 So I've got this cool new robot dog from Hiwonder and now I need to justify the $1000 purchase by building something cool with it.

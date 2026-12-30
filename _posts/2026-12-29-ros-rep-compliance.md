@@ -6,6 +6,8 @@ description: What the title says
 mermaid:
   enabled: true
   zoomable: false
+images:
+  slider: true
 ---
 
 Not gonna rehash rep [105](https://www.ros.org/reps/rep-0105.html) and [103](https://www.ros.org/reps/rep-0103.html) so have a read of them before reading this article.
