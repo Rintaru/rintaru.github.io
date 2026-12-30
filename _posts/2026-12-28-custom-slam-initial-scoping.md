@@ -2,7 +2,7 @@
 layout: post
 title: Building SLAM From Scratch
 date: 2026-12-28 16:40:16
-description: first post about custom slam
+description: first post about slam-from-scratch
 tags: custom_slam_project
 mermaid:
   enabled: true
@@ -36,7 +36,9 @@ graph TB;
 
 #### Purpose/Landscape:
 
-The purpose of the custom slam project is to enable my dog to generate a digital map that is usable for path planning and navigation, this will probably mean lining up with <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a>.
+The purpose of this slam-from-scratch project, is to teach me math-heavy concepts like optimizers and mapping. The metric for success will be a comparison of my slam-from-scratch algorithm's performance against gmapping and cartographer.
+
+Additionally I'll be evaluating usefulness for autonomous navigation, this will probably mean lining up with <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a>.
 Additionally, I want this project to be a platform for me to learn some complicated algorithms that I can go and use elsewhere.
 
 For the time being, the only hardware that I have available is a hiwonder robot dog with a 2D lidar mounted on top. One curve ball that I've had to deal with, is that this robot has been bundled with an old <i>old</i> 2019 Jetson nano, and it's running ROS 1 and ubuntu 18.04!
@@ -47,13 +49,13 @@ One other thing I'll have to deal with, is that a walking dog is a less than sta
 
 #### Requirements:
 
+- Data processing pipeline to generate performance comparisons against other slam algorithms
 - <a href="https://www.ros.org/reps/rep-0105.html">ROS Rep 105</a> compliant
 - SLAM algorithm should be portable (in particular, it shouldn't be dependent on ROS 1)
 - Orientation disturbance tolerant
 
 In addition to these requirements, I'm gonna add a couple more:
 
-- Data processing pipeline to generate performance comparisons against other slam algorithms
 - Process 2D Lidar with the possibility of extending to 3D points
 
 The processing pipeline is to help me gauge how well me code runs. I'm stipulating 3D point processing beccause I want to maximize use cases for my SLAM algorithm in the future.
