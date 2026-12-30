@@ -27,6 +27,7 @@ Ok so what does this actually entail? Removing any hard coded assumptions, this 
     navigation="true"
     pagination="true"
     pagination-clickable="true"
+    effect="fade"
     loop="true">
 
     <swiper-slide>
